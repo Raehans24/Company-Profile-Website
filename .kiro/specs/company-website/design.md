@@ -77,7 +77,46 @@ font-family: 'Inter', 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
 - **Active State**: Yellow underline or background
 - **Mobile Menu**: Blue background with white text
 
+## Configuration Management
+
+### Centralized Config Folder
+
+All configuration files are organized in a dedicated `config/` folder for better project organization:
+
+```
+config/
+├── .eslintrc.cjs      # ESLint linting rules and parser configuration
+├── postcss.config.js  # PostCSS plugins including Tailwind CSS processing
+├── tailwind.config.js # Tailwind CSS theme, colors, and BJT branding
+├── tsconfig.json      # TypeScript compiler options and project settings
+├── tsconfig.node.json # TypeScript configuration for Node.js tools
+└── vite.config.ts     # Vite build tool and development server configuration
+```
+
+### Configuration Benefits
+
+- **Centralized Management**: All config files in one location
+- **Cleaner Root Directory**: Reduced clutter in project root
+- **Better Organization**: Easier to find and maintain configurations
+- **Consistent References**: All tools reference configs from `config/` folder
+
+### Package.json Scripts
+
+All npm scripts are updated to reference the centralized config files:
+
+```json
+{
+  "scripts": {
+    "dev": "vite --config config/vite.config.ts",
+    "build": "tsc --project config/tsconfig.json && vite build --config config/vite.config.ts",
+    "lint": "eslint . --config config/.eslintrc.cjs --ext ts,tsx"
+  }
+}
+```
+
 ## Architecture
+
+### High-Level Architecture
 
 ```mermaid
 graph TB
@@ -144,6 +183,13 @@ src/
 │   └── globals.css
 └── docs/
     └── README.md
+config/
+├── .eslintrc.cjs
+├── postcss.config.js
+├── tailwind.config.js
+├── tsconfig.json
+├── tsconfig.node.json
+└── vite.config.ts
 ```
 
 ## Components and Interfaces

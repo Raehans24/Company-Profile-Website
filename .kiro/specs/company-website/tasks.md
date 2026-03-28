@@ -10,7 +10,7 @@ This implementation plan creates a modern React-based company website for **Berk
   - [x] 1.1 Initialize React application with Tailwind CSS
     - Create React app using Create React App or Vite
     - Install and configure Tailwind CSS with BJT brand colors
-    - Set up folder structure: Assets, Components, Sections, Pages, Hooks, Utils, Data, Styles, Docs
+    - Set up folder structure: Assets, Components, Sections, Pages, Hooks, Utils, Data, Styles, Docs, Config
     - Configure build scripts for development and production
     - _Requirements: 12.1, 12.2, 16.1, 16.3_
 

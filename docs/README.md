@@ -25,8 +25,16 @@ src/
 ├── hooks/           # Custom React hooks
 ├── utils/           # Helper functions
 ├── data/            # Static data and configuration
-├── styles/          # Additional styling
-└── docs/            # Project documentation
+└── styles/          # Additional styling
+config/
+├── .eslintrc.cjs    # ESLint configuration
+├── postcss.config.js # PostCSS configuration
+├── tailwind.config.js # Tailwind CSS configuration
+├── tsconfig.json    # TypeScript configuration
+├── tsconfig.node.json # TypeScript Node configuration
+└── vite.config.ts   # Vite build configuration
+docs/
+└── README.md        # Project documentation
 ```
 
 ## Development
@@ -60,7 +68,21 @@ npm run build
 npm run preview
 ```
 
+### Linting
+
+```bash
+npm run lint
+```
+
 ## Configuration
+
+All configuration files are organized in the `config/` folder:
+
+- **Vite**: `config/vite.config.ts` - Build tool configuration
+- **Tailwind**: `config/tailwind.config.js` - CSS framework configuration  
+- **TypeScript**: `config/tsconfig.json` - TypeScript compiler configuration
+- **ESLint**: `config/.eslintrc.cjs` - Code linting rules
+- **PostCSS**: `config/postcss.config.js` - CSS processing configuration
 
 ### BJT Brand Colors
 

@@ -178,7 +178,7 @@ A professional company website that showcases the organization's services, team,
 #### Acceptance Criteria
 
 1. THE React_Application SHALL organize code using modular folder structure
-2. THE React_Application SHALL separate Assets, Components, Sections, Pages, Hooks, Utils, Data, Styles, and Docs into distinct folders
+2. THE React_Application SHALL separate Assets, Components, Sections, Pages, Hooks, Utils, Data, Styles, Docs, and Config into distinct folders
 3. THE React_Application SHALL store all static files in the Assets folder including images, videos, and icons
 4. THE React_Application SHALL implement reusable Components that focus on UI without complex logic
 5. THE React_Application SHALL organize large page areas as Sections that combine multiple Components
@@ -188,6 +188,7 @@ A professional company website that showcases the organization's services, team,
 9. THE React_Application SHALL store static data in Data folder due to no backend requirement
 10. THE React_Application SHALL use Styles folder for additional styling when needed
 11. THE React_Application SHALL use Docs folder for project documentation including README.md for GitHub and project documentation files
+12. THE React_Application SHALL use Config folder for all configuration files including ESLint, Tailwind, TypeScript, Vite, and PostCSS configurations
 
 ### Requirement 13: File Naming and Component Conventions
 
